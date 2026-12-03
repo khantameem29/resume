@@ -1,15 +1,15 @@
 # Tameem Khan — Resume
 
-**Software Engineer | Backend Developer**
+**AI Engineer | Software Engineer**
 
 📄 **[Download / view resume (PDF)](Tameem_Khan_Resume.pdf)**
 
 ## Quick summary
 
-Backend-focused Software Engineer and B.Tech Computer Science (AI/ML) graduate with hands-on experience building Go microservices, RESTful APIs and event-driven systems using RabbitMQ, Docker and PostgreSQL, plus AI-powered applications with LangChain, LangGraph and RAG.
+AI Engineer and Software Engineer with a B.Tech in Computer Science (AI/ML), building AI-powered applications with LangChain, LangGraph and RAG, and backend systems in Go: microservices, REST APIs and event-driven services with RabbitMQ, Docker, PostgreSQL and MongoDB.
 
 - **Experience:** Software Engineer Intern (Backend) — Kaaslabs Automation (OPC) Pvt. Ltd. (Jan 2026 – May 2026)
-- **Projects:** [CollabX](https://khantameem29.github.io/collabxx/) · [Finora](https://khantameem29.github.io/finora/) · AI Career Mentor
+- **Projects:** [Collabxx](https://khantameem29.github.io/collabxx/) · [Finora](https://khantameem29.github.io/finora/) · AI Career Mentor
 - **Education:** B.Tech, Computer Science and Engineering (AI & ML) — Presidency University, Bengaluru (2022 – 2026)
 
 ## Links
