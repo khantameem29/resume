@@ -51,7 +51,7 @@ services with RabbitMQ, Docker, PostgreSQL and MongoDB, monitored with Prometheu
   <p><b>Backend &amp; Web:</b> REST APIs, Microservices, Event-Driven Architecture, Node.js, Express, RabbitMQ, Socket.io, JWT Authentication, React, Vite</p>
   <p><b>Databases:</b> PostgreSQL, MySQL, MongoDB, Redis</p>
   <p><b>DevOps &amp; Tools:</b> Docker, Docker Compose, Git, GitHub, GitHub Actions, CI/CD, Prometheus, OpenTelemetry, Jaeger, Postman, Vercel, Netlify</p>
-  <p><b>AI / ML:</b> LangChain, LangGraph, RAG, FAISS, Hugging Face, Google Gemini API</p>
+  <p><b>AI / ML:</b> LangChain, LangGraph, RAG, Embeddings, FAISS, Hugging Face, Google Gemini API, FastAPI</p>
 </div>
 
 <h2>Experience</h2>
@@ -67,13 +67,20 @@ services with RabbitMQ, Docker, PostgreSQL and MongoDB, monitored with Prometheu
 </ul>
 
 <h2>Projects</h2>
-<div class="row"><b>Collabxx – Student Project Collaboration Platform</b><span>React, Node.js, Express, Socket.io, JWT</span></div>
+<div class="row"><b>AI Career Mentor – RAG-Powered Career Gap Analysis</b><span>Python, FastAPI, LangGraph, LangChain, FAISS, Gemini</span></div>
+<ul>
+  <li>Built an AI mentor that reads a resume (PDF or text), matches it to any target role and generates a skill-gap analysis with a week-by-week learning plan.</li>
+  <li>Implemented hybrid retrieval (Hugging Face embeddings + FAISS, combined with skill-overlap scoring), raising role-match accuracy from 73% to 86% top-1 (100% top-2) on an evaluation set.</li>
+  <li>Orchestrated a LangGraph workflow with parallel branches and Gemini structured outputs, streaming live progress over Server-Sent Events from a FastAPI service, with offline fallbacks for every LLM step.</li>
+  <li>Shipped with Docker, 51 pytest tests and GitHub Actions CI. Live: <a href="https://khantameem29.github.io/ai-career-mentor/">khantameem29.github.io/ai-career-mentor</a></li>
+</ul>
+
+<div class="entry row"><b>Collabxx – Student Project Collaboration Platform</b><span>React, Node.js, Express, Socket.io, JWT</span></div>
 <ul>
   <li>Built a full-stack platform where student teams create projects, invite members and manage work end to end.</li>
   <li>Developed a drag-and-drop Kanban board with task priorities, assignees and due dates.</li>
   <li>Implemented real-time project chat with typing indicators and instant message delivery using Socket.io.</li>
   <li>Secured the platform with JWT authentication and role-based access control (owner/member roles, join requests, admin controls), plus file sharing, hackathons with judge scoring and a merit leaderboard.</li>
-  <li>Live demo runs the real Express backend inside a service worker, so it is always available, even offline.</li>
   <li>Live: <a href="https://khantameem29.github.io/collabxx/">khantameem29.github.io/collabxx</a></li>
 </ul>
 <div class="entry row"><b>Finora – Finance Habit Tracker</b><span>React, Node.js, Express, REST API, JWT</span></div>
@@ -83,13 +90,6 @@ services with RabbitMQ, Docker, PostgreSQL and MongoDB, monitored with Prometheu
   <li>Implemented spending insights, a spending personality, personalised tips and overspending alerts, along with habit streaks, budgets, savings goals and bank CSV import.</li>
   <li>Live: <a href="https://khantameem29.github.io/finora/">khantameem29.github.io/finora</a></li>
 </ul>
-<div class="entry row"><b>AI Career Mentor – AI-Powered Career Guidance</b><span>Python, LangChain, LangGraph, FAISS, Gemini</span></div>
-<ul>
-  <li>Built an AI career guidance application that analyzes a user's profile, identifies skill gaps against target roles and generates personalized learning recommendations.</li>
-  <li>Implemented a Retrieval-Augmented Generation (RAG) pipeline using Hugging Face embeddings and a FAISS vector store for relevant context retrieval.</li>
-  <li>Orchestrated the multi-step analysis workflow (profile analysis, skill-gap detection, recommendations) with LangChain and LangGraph, using Google Gemini as the LLM.</li>
-</ul>
-
 <h2>Education</h2>
 <div class="row"><b>B.Tech, Computer Science and Engineering (Artificial Intelligence &amp; Machine Learning)</b><span>2022 – 2026</span></div>
 <p class="sub">Presidency University, Bengaluru</p>
