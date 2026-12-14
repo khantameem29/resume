@@ -2,7 +2,7 @@
 
 **AI Engineer | Software Engineer**
 
-📄 **[Download / view resume (PDF)](Tameem_Khan_Resume.pdf)**
+📄 **[AI Engineer resume (PDF)](Tameem_Khan_Resume.pdf)** · **[Software Engineer / SDE resume (PDF)](Tameem_Khan_Resume_SDE.pdf)**
 
 ## Quick summary
 
